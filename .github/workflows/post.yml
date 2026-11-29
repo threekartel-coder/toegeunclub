@@ -9,10 +9,15 @@ on:
         type: choice
         options: [ko, en]
         required: true
+      force:
+        type: boolean
+        default: false
 jobs:
   post:
     runs-on: ubuntu-latest
+    concurrency: post-${{ inputs.lang || github.event.schedule }}
     env:
+      FORCE: ${{ inputs.force }}
       LANG_CODE: ${{ inputs.lang || (github.event.schedule == '7 10 * * *' && 'ko' || 'en') }}
       IMAGE_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}
     steps:

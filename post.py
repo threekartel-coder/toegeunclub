@@ -91,7 +91,10 @@ def all_media(me):
 
 def publish(data, lang):
     me = IG_ID[lang]
-    i = next_index(data, lang, all_media(me), dt.datetime.now(dt.timezone.utc))
+    media = all_media(me)
+    # FORCE=true: 사람이 수동 실행할 때만. 20시간 간격을 건너뛰되 올린 글은 다시 안 올림
+    now = dt.datetime.now(dt.timezone.utc) + (dt.timedelta(days=2) if os.environ.get("FORCE") == "true" else dt.timedelta())
+    i = next_index(data, lang, media, now)
     if i is None:
         return print("최근 20시간 안에 올렸습니다")
     if i >= len(data["posts"]):
