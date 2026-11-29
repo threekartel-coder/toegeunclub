@@ -1,0 +1,15 @@
+*.pdf
+.DS_Store
+.env
+photos/
+샘플/
+올리기/
+*.html
+sample_preview.jpg
+posts_4장_백업.json
+first.py
+build6.py
+solfa_cover.py
+__pycache__/
+릴스/
+sample2.py

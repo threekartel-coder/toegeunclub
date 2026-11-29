@@ -1,0 +1,22 @@
+name: post
+on:
+  schedule:
+    - cron: "7 10 * * *"   # 한글 계정: 한국시간 저녁 7:07
+    - cron: "7 23 * * *"   # 영어 계정: 미국 동부 저녁 6:07
+  workflow_dispatch:
+    inputs:
+      lang:
+        type: choice
+        options: [ko, en]
+        required: true
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    env:
+      LANG_CODE: ${{ inputs.lang || (github.event.schedule == '7 10 * * *' && 'ko' || 'en') }}
+      IMAGE_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 post.py "$LANG_CODE"
+        env:
+          IG_TOKEN: ${{ (inputs.lang == 'en' || github.event.schedule == '7 23 * * *') && secrets.IG_TOKEN_EN || secrets.IG_TOKEN_KO }}

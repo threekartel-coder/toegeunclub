@@ -1,0 +1,766 @@
+{
+ "start_date": "2026-12-07",
+ "ko": {
+  "brand": "퇴근클럽",
+  "labels": {
+   "mind": [
+    "",
+    "이런 날 있죠",
+    "다르게 보면",
+    "오늘 할 일 하나"
+   ],
+   "method": [
+    "회복 연습",
+    "왜 도움이 되냐면",
+    "이렇게 해봐",
+    "오늘 하나만"
+   ]
+  },
+  "save": "생각나는 사람한테 보내줘",
+  "tags": "#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+  "help": "힘든 상태가 오래 이어지면 혼자 견디지 마세요. 자살예방상담전화 109 (24시간)."
+ },
+ "en": {
+  "brand": "after work club",
+  "labels": {
+   "mind": [
+    "",
+    "Some days",
+    "Look again",
+    "One thing for today"
+   ],
+   "method": [
+    "Recovery practice",
+    "Why it helps",
+    "How to do it",
+    "One thing for today"
+   ]
+  },
+  "save": "Send this to whoever came to mind.",
+  "tags": "#afterworkclub #comfort #motivation #mentalwellness #hardday",
+  "help": "If things stay heavy, please don't carry it alone. In the US, call or text 988."
+ },
+ "posts": [
+  {
+   "type": "mind",
+   "ko": [
+    "오늘 회사에서\n깨지고 온 너한테",
+    "고생했다.\n\n집에 오는 길 내내\n그 말이 안 지워졌지.\n밥 생각도 없고.",
+    "속상한 게 당연해.\n잘하고 싶었으니까\n아픈 거야.\n\n아무렇지 않은 척\n안 해도 돼.",
+    "Q:우리는 실제보다\n상상 속에서\n더 자주 괴로워한다.|세네카, 『루킬리우스에게 보내는 편지』 13",
+    "H:오늘 밤엔 이것만|종이에 '실제로 있었던 일'만 적어|그 옆에 '내가 상상한 것'을 따로 적어|내일 할 일은 있었던 일에서 하나만",
+    "한 번 깨졌다고\n네가 깎이는 건 아니야.\n\n씻고, 뭐라도 먹고,\n오늘은 일찍 자.\n내일 또 보자."
+   ],
+   "en": [
+    "To you, who got\nchewed out at work",
+    "You did well to get home.\n\nThose words kept playing\nthe whole way.\nNo appetite either.",
+    "Of course it hurts.\nIt hurts because\nyou wanted to do well.\n\nNo need to act fine.",
+    "Q:We suffer more often\nin imagination\nthan in reality.|Seneca, Letters to Lucilius, 13",
+    "H:Just this tonight|Write only what actually happened|Beside it, write what you imagined|Pick tomorrow's task from the first list",
+    "One rough day\ndoesn't make you smaller.\n\nWash up, eat something,\nsleep early.\nSee you tomorrow."
+   ],
+   "photos": [
+    7,
+    59,
+    54,
+    41,
+    52,
+    5
+   ],
+   "caption": {
+    "ko": "오늘 회사에서 깨지고 온 너한테\n\n오늘 그 말, 집까지 따라왔지.\n지하철에서도, 씻으면서도 자꾸 다시 들렸을 거야.\n\n속상한 건 네가 그 일을 대충 하지 않았다는 뜻이야.\n아무 마음도 없었으면 이렇게 오래 남지 않아.\n\n오늘 밤에는 반박할 말 찾지 말고, 종이에 두 줄만 나눠 적어봐. 실제로 있었던 일, 내가 상상한 것.\n생각보다 상상 쪽이 길 수도 있어.\n\n밥은 꼭 먹고 자.\n\n오늘 제일 오래 남은 한마디가 뭐였어? 말하고 싶으면 여기 두고 가.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "To you, who got chewed out at work\n\nThose words followed you home, didn't they.\nOn the train, in the shower, playing again.\n\nIt stings because you didn't do the work carelessly.\nIf you didn't care, it wouldn't stay this long.\n\nTonight, don't hunt for the perfect comeback. Write two short lists: what happened, and what you imagined.\nThe second one is often longer.\n\nPlease eat something before you sleep.\n\nWhat line stayed with you longest today? Leave it here if you like.\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "또 실패할까 봐\n시작 못 하는 너한테",
+    "겁나는 거 알아.\n\n해봤다가 안 된 적이\n있으니까.\n그건 겁쟁이라서가 아니야.",
+    "망설인 시간도\n그냥 버린 건 아니야.\n그만큼\n오래 마음에 둔 일이잖아.",
+    "Q:아무것도 시도할\n용기가 없다면\n삶은 대체\n무엇이겠니.|빈센트 반 고흐, 동생 테오에게 쓴 편지 (1881)",
+    "H:아주 작게 시작하는 법|10분이면 끝나는 첫 단계를 정해|\"저녁 먹고 나면 한다\"처럼 때를 정해|잘했는지는 묻지 말고 했는지만 표시해",
+    "오늘 10분 했으면\n시작한 거야.\n\n잘 안 돼도 괜찮아.\n다시 하면 돼.\n그때도 여기 있을게."
+   ],
+   "en": [
+    "To you, too afraid\nof failing again\nto start",
+    "I know it's scary.\n\nYou tried once\nand it didn't work.\nThat doesn't make you a coward.",
+    "The time you hesitated\nwasn't wasted.\nIt shows how long\nyou've cared.",
+    "Q:What would life be\nif we had no courage\nto attempt anything?|Vincent van Gogh, letter to Theo (1881)",
+    "H:Starting very small|Choose a first step that takes ten minutes|Set a time, like \"after dinner\"|Mark that you did it, not how well",
+    "Ten minutes today\nmeans you've started.\n\nIf it goes badly,\ngo again.\nI'll be here."
+   ],
+   "photos": [
+    3,
+    49,
+    56,
+    4,
+    14,
+    21
+   ],
+   "caption": {
+    "ko": "또 실패할까 봐 시작 못 하는 너한테\n\n시작하려고 하면 지난번이 먼저 떠오르지.\n그때도 열심히 해보려고 했는데 말이야.\n\n겁이 나는 건 이상한 게 아니야. 한 번 넘어져 본 사람은 다 그 자리를 조심해.\n\n그러니까 이번에는 크게 마음먹지 말자. 10분이면 끝나는 첫 단계 하나만.\n잘했는지는 나중 일이고, 오늘은 했는지만 보면 돼.\n\n미루고 있는 일 하나, 뭔지 적어둘래? 적는 것부터가 시작이야.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "To you, too afraid of failing again to start\n\nThe moment you try to start, last time comes back first.\nYou meant it then, too.\n\nBeing scared isn't strange. Anyone who has fallen watches their step.\n\nSo don't make a big vow this time. One first step that takes ten minutes.\nHow well can wait. Today only asks whether.\n\nWhat have you been putting off? Writing it down counts as starting.\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "다 망쳤다 싶은 날,\n곰팡이 이야기 하나",
+    "1928년 9월,\n플레밍이라는 과학자가\n휴가에서 돌아와 보니\n세균 배양접시에\n곰팡이가 피어 있었어.",
+    "버려도 이상하지 않은\n접시였지.\n\n그런데 곰팡이 주변만\n세균이 사라진 걸\n그 사람은 들여다봤어.",
+    "그게 페니실린이야.\n\n바로 약이 되진 않았어.\n다른 연구자들이 이어받아\n10년 넘게 지나서야\n사람들을 살리기 시작했고.",
+    "H:버리기 전에 3분|오늘 어긋난 일 하나를 적어|거기서 새로 알게 된 걸 한 줄 붙여|그대로 덮어두고 내일 다시 봐",
+    "네 오늘이\n당장 뭐가 되진 않아도 돼.\n\n망친 것 같은 날에도\n남는 게 있어.\n너무 빨리 버리지 마."
+   ],
+   "en": [
+    "A day you think\nyou ruined.\nHere's a story about mold.",
+    "In September 1928,\na scientist named Fleming\ncame back from holiday\nto find mold\non a bacteria dish.",
+    "It would have been normal\nto throw it out.\n\nBut he looked closely:\naround the mold,\nthe bacteria were gone.",
+    "That was penicillin.\n\nIt didn't become medicine\nright away.\nOthers carried it on,\nand more than ten years later\nit began saving lives.",
+    "H:Three minutes before you toss it|Write one thing that went wrong today|Add one thing you learned from it|Leave it and look again tomorrow",
+    "Your today doesn't have\nto become anything yet.\n\nEven a ruined day\nleaves something.\nDon't throw it out\ntoo fast."
+   ],
+   "photos": [
+    40,
+    34,
+    45,
+    52,
+    59,
+    7
+   ],
+   "caption": {
+    "ko": "다 망쳤다 싶은 날, 곰팡이 이야기 하나\n\n뭘 해도 어긋나는 날이 있어. 그럴 땐 하루를 통째로 버리고 싶어지지.\n\n그런데 어떤 과학자는 망친 것처럼 보이는 접시를 한 번 더 들여다봤어. 거기서 시작된 게 페니실린이야.\n\n네 오늘이 당장 대단한 게 될 거라는 말은 아니야. 다만 버리기 전에 한 번만 더 보자는 거야.\n\n오늘 어긋난 일에서 새로 알게 된 게 하나라도 있어?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "A day you think you ruined. Here's a story about mold.\n\nSome days nothing lines up, and you want to throw the whole day out.\n\nOne scientist looked twice at a dish that seemed ruined. Penicillin began there.\n\nI'm not saying your day will become something grand. Just look once more before you toss it.\n\nDid today's mess teach you even one thing?\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "자꾸 하다 마는\n너한테",
+    "또 하다 말았지.\n그래서 이번엔\n시작도 하기 전에\n너부터 못 믿겠고.",
+    "포기했던 게 부끄럽지?\n안 그래도 돼.\n해보려던 마음이\n아직 남아 있잖아.\n\n괜찮아.\n그만둔 만큼\n다시 시작도 해본 거야.\n그거 아무나 못 해.",
+    "Q:천 리 길도\n발밑에서\n시작된다.|노자, 『도덕경』 64장",
+    "H:딱 5분 시작법|미뤄둔 것 중 제일 작은 걸 골라|5분 알람을 맞춰|울리면 그만둬도 된다고 정해",
+    "오늘 5분이면 충분해.\n또 멈추면\n또 시작하면 돼.\n나는 네 편이야."
+   ],
+   "en": [
+    "If you keep quitting,\nread this",
+    "You quit last time.\nSo this time you doubt yourself\nbefore you even begin.",
+    "Ashamed you quit?\nYou don't have to be.\nThe part of you that wanted it\nis still here.",
+    "Q:A journey of a thousand li\nbegins\nbeneath your feet.|Laozi, Tao Te Ching, 64",
+    "H:The five-minute start|Pick the smallest thing you've put off|Set a five-minute timer|Decide you may stop when it rings",
+    "Five minutes is enough today.\nIf you stop again,\nstart again.\nI'm on your side."
+   ],
+   "photos": [
+    24,
+    17,
+    25,
+    41,
+    48,
+    55
+   ],
+   "caption": {
+    "ko": "자꾸 하다 마는 너한테\n\n또 하다 말았다고 스스로를 놀리고 있지.\n\n그런데 그만뒀다는 건 한 번은 시작했다는 거야. 그게 쌓였어.\n\n이번엔 계획표 말고 5분 알람 하나만 맞춰. 울리면 그만둬도 돼. 진짜로.\n\n다시 꺼내고 싶은 일이 있다면 뭐야?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "If you keep quitting, read this\n\nYou're teasing yourself for quitting again.\n\nBut quitting means you started. That adds up.\n\nThis time skip the plan. Set one five-minute alarm. When it rings you may stop. Really.\n\nWhat would you like to pick up again?\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "뭔가 망친 것\n같은 날",
+    "공들인 게 안 됐구나.\n머릿속에서 자꾸\n'역시 나는'\n이러고 있지.",
+    "공들였으니까\n아픈 거야.\n대충 했으면\n이렇게 안 속상해.\n고생했어.\n\n속상한 게 당연해.\n근데 '나는 안 돼'까지는\n가지 마.\n이번 게 안 된 거야.",
+    "일본에는 깨진 그릇을\n옻칠과 금으로 이어 붙이는\n'긴쓰기'라는 기법이 있어.\n\n깨진 자국을\n숨기지 않고 드러내.",
+    "H:망친 날 정리법|종이에 이번에 알게 된 것 하나|다음에 바꿀 것 하나|적었으면 덮고 밥 먹기",
+    "오늘은 여기까지.\n푹 자.\n내일의 너는\n오늘보다 하나 더 알아."
+   ],
+   "en": [
+    "After a failed day,\nkeep this",
+    "Something you worked hard on\ndidn't work out.\nAnd your head keeps writing\nsentences that start with\n\"Of course I...\"",
+    "It hurts because\nyou put yourself into it.\nYou did the work.\nThat counts.",
+    "In Japan there is kintsugi:\nmending broken pottery\nwith lacquer and gold.\n\nThe break isn't hidden.\nIt shows.",
+    "H:After a bad result|Write one thing you learned|Write one thing to change|Close the page and eat",
+    "That's enough for today.\nSleep well.\nTomorrow you know\none thing more."
+   ],
+   "photos": [
+    8,
+    3,
+    10,
+    20,
+    33,
+    44
+   ],
+   "caption": {
+    "ko": "뭔가 망친 것 같은 날\n\n공들인 게 안 됐을 때는 괜찮다는 말도 잘 안 들려.\n\n안 들려도 돼. 속상해할 시간은 필요해.\n그래도 '나는 안 돼'까지는 가지 말자. 안 된 건 이번 시도야.\n\n깨진 자국을 금으로 이어 붙이는 그릇도 있대.\n\n이번에 알게 된 것 하나만 남긴다면 뭐야?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "After a failed day, keep this\n\nWhen something you worked on falls through, even \"it's okay\" won't land.\n\nThat's fine. You need time to be upset.\nJust don't go as far as \"I can't.\" This attempt didn't work.\n\nSome bowls are mended with gold along the cracks.\n\nIf you keep just one lesson, what is it?\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "method",
+   "source": "참고: Balban 외, Cell Reports Medicine, 2023",
+   "ko": [
+    "갑자기 불안해질 때\n1분만",
+    "불안한 건\n네가 약해서가 아니야.\n몸이 너를\n지키려고 하는 거야.\n잠깐 같이 숨 쉬자.",
+    "숨을 길게 내쉬면\n급해진 몸이\n조금씩 가라앉아.\n아무 데서나 돼.\n\n지금 세 번만 해봐.\n어지러우면 멈추고\n그냥 편하게 숨 쉬어.",
+    "Q:우리는 실제보다\n상상 속에서\n더 자주 괴로워한다.|세네카, 『루킬리우스에게 보내는 편지』 13",
+    "H:이렇게 해봐|코로 들이마시고|한 번 더 짧게 들이마신 뒤|입으로 길게 내쉬어|1분만 반복해",
+    "조금 가라앉았어?\n안 됐어도 괜찮아.\n이따 한 번 더 해.\n불안이 오래가면\n꼭 누구한테 말해."
+   ],
+   "en": [
+    "A one-minute breath\nfor anxious moments",
+    "Anxiety isn't weakness.\nIt's your body\ntrying to protect you.\nBreathe with me a moment.",
+    "A long exhale helps\na racing body\nsettle down.\nNo tools, no special place.\n\nTry three rounds now.\nIf you feel dizzy,\nstop and breathe normally.",
+    "Q:We suffer more often\nin imagination\nthan in reality.|Seneca, Letters to Lucilius, 13",
+    "H:How to do it|Inhale through your nose|Take a second short sip of air|Exhale slowly by mouth|Repeat for one minute",
+    "A bit calmer?\nIf not, that's okay.\nTry once more later.\nIf it stays, please\ntell someone."
+   ],
+   "photos": [
+    45,
+    51,
+    58,
+    6,
+    16,
+    24
+   ],
+   "caption": {
+    "ko": "갑자기 불안해질 때 1분만\n\n갑자기 가슴이 빨라질 때가 있지. 이유를 찾을수록 더 커지고.\n\n그럴 땐 생각보다 숨부터야. 코로 들이마시고, 한 번 더 짧게 마신 다음, 입으로 길게.\n\n어지러우면 멈추고 편하게 쉬어. 안 가라앉아도 네 잘못 아니야.\n\n지금 해봤으면, 조금이라도 달라졌는지 알려줘.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n힘든 상태가 오래 이어지면 혼자 견디지 마세요. 자살예방상담전화 109 (24시간).\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "A one-minute breath for anxious moments\n\nSometimes your heart speeds up, and hunting for the reason makes it louder.\n\nBreathe before you think. In through the nose, a second short sip, then a long breath out.\n\nStop if you feel dizzy. If it doesn't settle, that's not your fault.\n\nIf you tried it now, did anything shift, even a little?\n\nSave it for later, or send it to someone who came to mind.\n\nIf things stay heavy, please don't carry it alone. In the US, call or text 988.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "퇴근했잖아.\n이제 그만 불안해해",
+    "집에 왔는데도\n머리는 아직 회사지.\n할 일은 남았고\n몸은 안 움직이고.",
+    "오늘도 할 만큼 했어.\n남들 눈엔 안 보여도\n버티느라\n힘을 다 쓴 거야.\n\n게으른 거 아니야.\n지친 거야.\n폰도 배터리 없으면\n충전부터 하잖아.",
+    "겨울나무가\n잎을 떨구는 건\n죽어서가 아니야.\n\n물과 힘을 아끼면서\n봄까지 버티는 거야.",
+    "H:머리에서 일 내려놓기|자기 전에 내일 할 일을 5분만 적어|다 못 한 일도 그대로 적어|적었으면 노트를 덮어, 이제 퇴근 끝",
+    "이제 됐어.\n그만 불안해해도 좋아.\n오늘 진짜 고생했다.\n쉬어라."
+   ],
+   "en": [
+    "When \"lazy\"\nturns out to be tired",
+    "The list keeps growing\nand your body won't move.\nThen you scold yourself\nfor it.",
+    "You did plenty today.\nEven if nobody saw it,\nholding on\ntook everything.",
+    "A tree that drops\nits leaves in winter\nhasn't died.\n\nIt is saving water\nand strength\nuntil spring.",
+    "H:Putting work down|Spend five minutes writing tomorrow's tasks|Include the unfinished ones|Close the notebook. Work is over.",
+    "That's it.\nYou can stop worrying now.\nYou worked hard today.\nRest."
+   ],
+   "photos": [
+    1,
+    40,
+    47,
+    54,
+    2,
+    9
+   ],
+   "source": "참고: Scullin 외, J. Experimental Psychology, 2018",
+   "caption": {
+    "ko": "퇴근했잖아. 이제 그만 불안해해\n\n퇴근은 몸이 먼저 하고 머리는 한참 뒤에 하더라.\n\n남은 일이 자꾸 떠오르면, 자기 전에 5분만 내일 할 일을 적어. 머릿속에 들고 있지 않아도 되게.\n\n적었으면 덮어. 오늘 할 만큼 했어.\n\n아직 머리에 남아 있는 일이 있어? 여기 내려놓고 가.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "When \"lazy\" turns out to be tired\n\nYour body leaves work first. Your head follows much later.\n\nIf tasks keep coming back, spend five minutes before bed writing tomorrow's list, so you don't have to hold it.\n\nThen close it. You've done enough today.\n\nWhat's still on your mind? Set it down here.\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "다들 잘나가는 것\n같은 날",
+    "누구는 승진했대.\n누구는 집을 샀대.\n가만있던 내 하루가\n갑자기 초라해 보이지.",
+    "부러운 건\n나쁜 마음이 아니야.\n너도 잘하고 싶다는\n뜻이니까.\n그 마음은 귀한 거야.\n\n남 소식은\n잘된 장면만 와.\n그 앞의 몇 년은\n너한테 안 보여.",
+    "Q:어떤 것은\n우리에게 달려 있고\n어떤 것은\n그렇지 않다.|에픽테토스, 『엥케이리디온』 1",
+    "H:다윈처럼 걷기|다윈은 정해둔 산책길을 매일 걸었어|폰은 두고 10분만 같은 길을 걸어|걸으면서 '내가 할 일 하나'만 생각해",
+    "네 속도로 가도 돼.\n늦은 게 아니라\n네 길을 가는 중이야.\n잘하고 있어."
+   ],
+   "en": [
+    "When everyone else\nseems ahead",
+    "Someone got promoted.\nSomeone bought a house.\nAnd your ordinary day\nsuddenly looks small.",
+    "Envy isn't a bad heart.\nIt means you want\nto do well too.\nThat wish matters.",
+    "Q:Some things are\nup to us,\nand some are not.|Epictetus, Enchiridion 1",
+    "H:Walk like Darwin|Darwin walked the same path every day|Leave your phone, walk ten minutes|Think about one thing that is yours to do",
+    "Go at your pace.\nYou're on your own road.\nYou're doing fine."
+   ],
+   "photos": [
+    17,
+    19,
+    30,
+    43,
+    50,
+    57
+   ],
+   "caption": {
+    "ko": "다들 잘나가는 것 같은 날\n\n남의 좋은 소식을 봤는데 축하보다 내 걱정이 먼저 들 때가 있어.\n\n못난 마음 아니야. 너도 잘하고 싶은 거야.\n\n폰은 두고 10분만 걸어. 걸으면서 내가 할 수 있는 일 하나만 생각해.\n\n작년의 너보다 나아진 것 하나, 뭐가 있어?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "When everyone else seems ahead\n\nSometimes you see good news and worry about yourself before you cheer.\n\nThat isn't a mean heart. You want to do well too.\n\nLeave the phone and walk ten minutes. Think about one thing that is yours to do.\n\nWhat's one thing you do better than a year ago?\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "method",
+   "source": "참고: Ekers 외, PLOS ONE, 2014 (행동 활성화 메타분석)",
+   "ko": [
+    "도무지 의욕이\n안 날 때",
+    "의욕이 없는 건\n네 탓이 아니야.\n누구나 그런 날이 와.\n억지로 힘내라고는\n안 할게.",
+    "하고 싶어져야\n움직일 것 같지.\n근데 조금 움직이면\n기분이 따라오기도 해.\n\n컵 하나 씻기.\n창문 열기.\n그 정도면 충분해.",
+    "Q:하루를 다 살아내야\n한다고 생각하지 마.\n삶 전체를 한꺼번에\n떠올리면 지친다.|마르쿠스 아우렐리우스, 『명상록』 8권 36 (풀어 씀)",
+    "H:이렇게 해봐|2분이면 끝나는 걸 골라|기분은 묻지 말고 시작해|끝나면 기분을 한 단어로 적어",
+    "컵 하나 씻었으면\n오늘은 이긴 거야.\n진짜로.\n내일도 작게 가자."
+   ],
+   "en": [
+    "No motivation?\nFlip the order",
+    "No motivation\nisn't your fault.\nEveryone has these days.\nI won't tell you\nto cheer up.",
+    "We wait to feel like it\nbefore we move.\nBut a small action\ncan pull the mood\nalong behind it.\n\nWash one cup.\nOpen a window.\nThat's enough.",
+    "Q:Do not disturb yourself\nby picturing\nyour whole life at once.|Marcus Aurelius, Meditations 8.36",
+    "H:How to do it|Pick a two-minute task|Start without asking how you feel|Afterwards, name your mood in one word",
+    "If you washed one cup,\nyou won today.\nReally.\nSmall again tomorrow."
+   ],
+   "photos": [
+    6,
+    5,
+    15,
+    23,
+    39,
+    46
+   ],
+   "caption": {
+    "ko": "도무지 의욕이 안 날 때\n\n아무것도 하기 싫은 날에 힘내라는 말은 좀 버겁지.\n\n그래서 힘내라고는 안 할게. 컵 하나만 씻자. 창문만 열어도 좋고.\n\n의욕은 가끔 움직인 다음에 따라와. 안 따라와도 오늘은 그걸로 됐어.\n\n오늘 해낸 제일 작은 일이 뭐야?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n힘든 상태가 오래 이어지면 혼자 견디지 마세요. 자살예방상담전화 109 (24시간).\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "No motivation? Flip the order\n\nOn a day you can't do anything, \"cheer up\" is heavy.\n\nSo I won't say it. Wash one cup. Or just open a window.\n\nMotivation sometimes follows movement. If it doesn't, that was enough for today.\n\nWhat's the smallest thing you managed today?\n\nSave it for later, or send it to someone who came to mind.\n\nIf things stay heavy, please don't carry it alone. In the US, call or text 988.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "오늘 한 게 없다고\n생각하는 너한테",
+    "바쁘긴 했는데\n저녁 되니까\n뭘 했는지\n모르겠지.",
+    "그런 날엔\n스스로가 한심해 보이지.\n근데 너는 오늘도\n하루를 끝까지 살았어.\n\n일어났고,\n갈 데 갔고,\n집에 돌아왔잖아.\n그것만도 벅찬 날이 있어.",
+    "운동한 근육은\n움직이는 동안이 아니라\n쉬는 동안 회복해.\n\n쉬는 것도\n훈련의 일부야.",
+    "H:프랭클린의 저녁 질문|벤저민 프랭클린은 밤마다 물었대|\"오늘 내가 한 좋은 일은 뭐지?\"|딱 하나만 답을 적어. 작아도 돼",
+    "아무것도 안 한 날은\n없어.\n오늘도 너는 버텼고\n그걸로 됐어."
+   ],
+   "en": [
+    "The day you think\nyou did nothing",
+    "You were busy all day,\nyet by evening\nyou can't say what you did.",
+    "Days like this\nmake you feel useless.\nBut you lived this one\nright to the end.",
+    "Muscles rebuild\nwhile you rest,\nnot while you lift.\n\nRest is part\nof the training.",
+    "H:Franklin's evening question|Benjamin Franklin asked himself nightly|\"What good have I done today?\"|Write one answer. Small counts.",
+    "There's no such thing\nas a day of nothing.\nYou held on.\nThat will do."
+   ],
+   "photos": [
+    59,
+    53,
+    1,
+    8,
+    18,
+    29
+   ],
+   "caption": {
+    "ko": "오늘 한 게 없다고 생각하는 너한테\n\n저녁이 됐는데 한 게 하나도 없는 것 같은 날.\n\n일어났고, 갈 데 갔고, 무사히 돌아왔잖아. 그게 벅찬 날이 있어.\n\n자기 전에 프랭클린처럼 물어봐. 오늘 내가 한 좋은 일은 뭐였지? 작아도 돼.\n\n그 답, 여기에 하나 남겨줄래?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "The day you think you did nothing\n\nEvening comes and it feels like you did nothing.\n\nYou got up, went where you had to, and made it home. Some days that is a lot.\n\nAsk what Franklin asked at night: what good have I done today? Small is fine.\n\nWill you leave your answer here?\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "밤에 걱정이\n몰려올 때",
+    "아직 오지도 않은 일이\n한꺼번에 몰려오지.\n뭐부터 해야 할지\n모르겠고.",
+    "밤에는 작은 일도\n크게 보여.\n네가 예민해서가 아니라\n밤이라서 그래.\n\n머리로만 풀지 마.\n밤에는 잘 안 풀려.\n종이 한 장 꺼내.",
+    "Q:우리는 실제보다\n상상 속에서\n더 자주 괴로워한다.|세네카, 『루킬리우스에게 보내는 편지』 13",
+    "H:걱정에 예약 시간 주기|걱정을 종이에 다 적어|\"내일 오후 6시, 15분\"을 걱정 시간으로 정해|지금 또 떠오르면 '그때 하자' 하고 넘겨",
+    "남은 건\n밝을 때 보자.\n지금은\n눈 감아도 돼.\n잘 자."
+   ],
+   "en": [
+    "When worries\narrive all at once",
+    "Things that haven't happened\nshow up in one big pile\nand you don't know\nwhere to start.",
+    "At night small things\nlook huge.\nIt isn't you.\nIt's the hour.",
+    "Q:We suffer more often\nin imagination\nthan in reality.|Seneca, Letters to Lucilius, 13",
+    "H:Give worry an appointment|Write every worry down|Set fifteen minutes tomorrow at 6 p.m.|If it returns now, say \"later\" and let it pass",
+    "Look at the rest\nin daylight.\nYou can close your eyes now.\nSleep well."
+   ],
+   "photos": [
+    42,
+    49,
+    56,
+    4,
+    14,
+    21
+   ],
+   "source": "참고: Borkovec 외, 걱정 시간 정하기(자극 통제), 1983",
+   "caption": {
+    "ko": "밤에 걱정이 몰려올 때\n\n밤에는 작은 걱정도 커 보여. 네가 약해서가 아니라 밤이라서 그래.\n\n지금 다 풀려고 하지 말고 종이에 적어. 그리고 내일 저녁 15분을 걱정 시간으로 정해둬.\n\n또 떠오르면 '그때 하자' 하고 넘겨.\n\n오늘 밤 미뤄둘 걱정 하나, 뭐야?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "When worries arrive all at once\n\nAt night small worries look large. Not because you're weak, because it's night.\n\nDon't solve it all now. Write it down and book fifteen minutes tomorrow evening for worrying.\n\nWhen it returns, say \"later.\"\n\nWhich worry will you postpone tonight?\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "method",
+   "source": "참고: Seligman 외, American Psychologist, 2005",
+   "ko": [
+    "자기 전에\n3분만 해봐",
+    "하루가 힘들수록\n좋았던 건 잘 안 떠올라.\n억지로 찾지 않아도 돼.\n작은 것 하나면 돼.",
+    "안 좋았던 일은\n오래 남잖아.\n좋았던 걸 적어두면\n하루가 다르게 남아.\n\n오늘 밤에\n첫 줄부터 써.\n커피 맛있었던 것도 돼.",
+    "Q:세상은 고통으로\n가득하지만,\n그것을 이겨내는 일로도\n가득하다.|헬렌 켈러, 『낙관주의』 (1903)",
+    "H:이렇게 해봐|오늘 좋았던 일 세 개를 적어|왜 그랬는지 한 줄씩 붙여|일주일만 이어가 봐",
+    "오늘 좋았던 게\n하나도 없었다면\n이걸 끝까지 읽은 거,\n그거 하나 적어.\n잘 자."
+   ],
+   "en": [
+    "Three good things,\nthree minutes\nbefore sleep",
+    "On hard days\nthe good parts hide.\nNo need to force it.\nOne small one will do.",
+    "Bad moments tend to stick\nlonger than good ones.\nWriting the good ones down\nchanges what the day leaves.\n\nWrite the first line tonight.\nA warm coffee counts.",
+    "Q:Although the world is full\nof suffering,\nit is full also\nof the overcoming of it.|Helen Keller, Optimism (1903)",
+    "H:How to do it|Write three things that went well|Add one line on why|Keep it up for a week",
+    "If nothing was good today,\nwrite that you read this\nto the end.\nSleep well."
+   ],
+   "photos": [
+    14,
+    34,
+    45,
+    52,
+    59,
+    7
+   ],
+   "caption": {
+    "ko": "자기 전에 3분만 해봐\n\n하루가 힘들면 좋았던 일은 잘 안 떠올라. 억지로 찾지 않아도 돼.\n\n커피가 맛있었다, 버스가 바로 왔다. 그 정도면 충분해.\n\n세 개가 어려우면 하나만 적고 자.\n\n오늘 괜찮았던 순간 하나만 알려줘.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n힘든 상태가 오래 이어지면 혼자 견디지 마세요. 자살예방상담전화 109 (24시간).\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "Three good things, three minutes before sleep\n\nAfter a hard day the good parts hide. No need to force them.\n\nThe coffee was good. The bus came right away. That counts.\n\nIf three is too many, write one and sleep.\n\nTell me one okay moment from today.\n\nSave it for later, or send it to someone who came to mind.\n\nIf things stay heavy, please don't carry it alone. In the US, call or text 988.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "불합격 메일\n받은 너한테",
+    "지원했고, 기다렸고,\n짧은 답장이 왔지.\n\"함께하지 못해\n아쉽습니다.\"",
+    "그 메일 보는 순간\n가슴이 내려앉았지.\n얼마나 기다렸는지\n알아.\n속상해해도 돼.\n\n그 자리엔\n네가 모르는 사정이 많아.\n메일 한 통에\n너를 다 맡기지 마.",
+    "1597년, 남은 배가\n열두 척 남짓일 때\n이순신은 임금에게\n이렇게 적었어.\n\n\"아직 열두 척의\n배가 있습니다.\"",
+    "H:불합격 다음 날|오늘은 아무것도 고치지 마|내일 지원서에서 한 곳만 다듬어|다음 지원처 하나를 골라",
+    "너를 알아볼 자리는\n아직 남아 있어.\n오늘은 맛있는 거 먹어.\n너 그럴 자격 있어."
+   ],
+   "en": [
+    "The day the\nrejection email\narrives",
+    "You applied. You waited.\nThen a short reply:\n\"We've decided\nnot to move forward.\"",
+    "Your heart sank\nwhen you opened it.\nYou waited so long.\nIt's okay to be upset.",
+    "In 1597, with only\nabout twelve ships left,\nthe Korean admiral\nYi Sun-sin wrote\nto his king:\n\n\"I still have twelve ships.\"",
+    "H:The day after a no|Fix nothing today|Tomorrow, improve one part of your application|Choose the next place to apply",
+    "A place that sees you\nis still out there.\nEat something good tonight.\nYou've earned it."
+   ],
+   "photos": [
+    15,
+    17,
+    25,
+    41,
+    48,
+    55
+   ],
+   "caption": {
+    "ko": "불합격 메일 받은 너한테\n\n기다렸던 만큼 그 짧은 답장이 아프지.\n\n그 한 통이 너를 다 잰 건 아니야. 자리를 정하는 데에는 우리가 모르는 사정이 많아.\n\n오늘은 아무것도 고치지 마. 맛있는 거 먹고, 내일 한 곳만 다듬자.\n\n지금 기분, 한 단어로 남겨도 돼.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "The day the rejection email arrives\n\nYou waited so long, so the short reply hurts.\n\nThat one email did not measure all of you. A lot goes into filling a role that we never see.\n\nFix nothing today. Eat something good, and polish one part tomorrow.\n\nOne word for how you feel is enough.\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "매일 하는데\n안 느는 것 같지?",
+    "꾸준히 했는데\n계속 제자리 같고.\n이게 맞나 싶지.",
+    "꾸준히 한 사람만\n이런 고민을 해.\n안 했으면\n제자리인지도 몰라.\n너 잘해왔어.\n\n한참 멈춘 것 같다가\n어느 날 갑자기\n되는 게 있어.\n그 전까진 티가 안 나.",
+    "겨울나무가\n잎을 떨구는 건\n죽어서가 아니야.\n\n물과 힘을 아끼면서\n봄까지 버티는 거야.",
+    "H:늘고 있는지 확인하기|오늘의 결과를 사진이나 글로 남겨|한 달 전 것과 나란히 놓아|달라진 것 하나만 찾아",
+    "조급해하지 마.\n뿌리 내리는 때는\n원래 안 보여.\n계속 가자."
+   ],
+   "en": [
+    "Showing up daily\nbut not improving?",
+    "You keep at it\nand nothing seems to move.\nYou wonder if it's worth it.",
+    "Only people who keep going\nask this question.\nYou've been showing up.\nThat's real.",
+    "A tree that drops\nits leaves in winter\nhasn't died.\n\nIt is saving water\nand strength\nuntil spring.",
+    "H:Checking your progress|Record today's work|Put it beside last month's|Find one difference",
+    "Don't rush.\nRoots grow\nwhere you can't see.\nKeep going."
+   ],
+   "photos": [
+    23,
+    3,
+    10,
+    20,
+    33,
+    44
+   ],
+   "caption": {
+    "ko": "매일 하는데 안 느는 것 같지?\n\n매일 했는데 제자리 같으면 맥이 풀려.\n\n늘고 있는 건 원래 잘 안 보여. 겨울나무도 가만있는 것 같지만 버티는 중이잖아.\n\n오늘 것을 하나 남겨두고 한 달 뒤에 나란히 놓아보자.\n\n요즘 꾸준히 하고 있는 게 뭐야? 자랑해도 돼.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "Showing up daily but not improving?\n\nWhen you show up daily and nothing seems to move, it drains you.\n\nGrowth is hard to see while it happens. A winter tree looks still, but it's holding on.\n\nSave today's work and set it beside next month's.\n\nWhat have you kept doing lately? Feel free to brag.\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "method",
+   "source": "참고: Pennebaker·Beall, J. Abnormal Psychology, 1986",
+   "ko": [
+    "머리가 너무\n복잡할 때",
+    "머리가 복잡한 건\n네가 많은 걸\n혼자 들고 있어서야.\n잠깐 내려놔도 돼.",
+    "머릿속에서만 돌던 건\n글로 꺼내면\n모양이 보여.\n아무한테도 안 보여줘도 돼.\n\n15분이 길면\n5분만 해.\n너무 힘들어지면\n멈춰도 돼.",
+    "Q:사람을 흔드는 건\n일 자체보다\n그 일에 대한\n생각이다.|에픽테토스, 『엥케이리디온』 5",
+    "H:이렇게 해봐|타이머 15분 맞춰|맞춤법은 신경 쓰지 마|있었던 일과 느낀 걸 써|다 쓰면 버려도 돼",
+    "다 쓰고 나면\n조금 가벼워질 거야.\n안 그래도 괜찮아.\n오늘 애썼어."
+   ],
+   "en": [
+    "Mind too full?\nWrite for\n15 minutes",
+    "A crowded head means\nyou're carrying a lot alone.\nYou may set it down\nfor a while.",
+    "What loops in your head\ntakes shape\non paper.\nNobody else needs to see it.\n\nToo long? Start with five.\nIf it gets too heavy, stop.",
+    "Q:People are disturbed\nnot by things,\nbut by their view\nof them.|Epictetus, Enchiridion 5",
+    "H:How to do it|Set a 15-minute timer|Ignore spelling|Write what happened and how it felt|Throw it away if you like",
+    "You may feel lighter after.\nIt's fine if you don't.\nYou tried today."
+   ],
+   "photos": [
+    33,
+    51,
+    58,
+    6,
+    16,
+    24
+   ],
+   "caption": {
+    "ko": "머리가 너무 복잡할 때\n\n머리가 꽉 찬 건 네가 많은 걸 혼자 들고 있어서야.\n\n15분 타이머를 맞추고 아무렇게나 써봐. 맞춤법도, 순서도 신경 쓰지 말고.\n\n아무한테도 안 보여줘도 돼. 너무 힘들어지면 멈춰.\n\n제일 먼저 떠오른 단어가 뭐였어?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n힘든 상태가 오래 이어지면 혼자 견디지 마세요. 자살예방상담전화 109 (24시간).\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "Mind too full? Write for 15 minutes\n\nYour head is crowded because you're carrying a lot alone.\n\nSet fifteen minutes and write anything. Ignore spelling and order.\n\nNobody has to see it. If it gets too heavy, stop.\n\nWhat word came up first?\n\nSave it for later, or send it to someone who came to mind.\n\nIf things stay heavy, please don't carry it alone. In the US, call or text 988.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "아침 실수가\n아직도 생각나?",
+    "자꾸 그 장면이\n다시 재생되지.\n하루가 통째로\n거기 묶여 있고.",
+    "실수하고 신경 쓰는 건\n책임감이 있어서야.\n아무나 그러지 않아.\n너 괜찮은 사람이야.\n\n열 번 돌려봤으면\n이제 새로 알 건\n거의 없어.\n그만 봐도 돼.",
+    "Q:잘못하고도\n고치지 않는 것,\n그게 진짜 잘못이다.|『논어』 위령공 편",
+    "H:실수 마무리하기|고칠 수 있는 것부터 고쳐|사과할 일이면 짧게 사과해|다음에 막을 방법 한 줄 적어",
+    "사람은 다 실수해.\n너만 그런 거 아니야.\n이제 그 장면은\n꺼도 돼."
+   ],
+   "en": [
+    "When one mistake\neats the whole day",
+    "A morning mistake\nfollows you into the night.\nYou replay it ten times.",
+    "You care about the mistake\nbecause you're responsible.\nNot everyone is.\nYou're a decent person.",
+    "Q:To make a mistake\nand not correct it:\nthat is the mistake.|Confucius, Analects, Book 15",
+    "H:Closing a mistake|Fix what can be fixed|Apologize briefly if needed|Write one line to prevent it",
+    "Everyone slips.\nNot just you.\nYou can turn off\nthe replay now."
+   ],
+   "photos": [
+    20,
+    40,
+    47,
+    54,
+    2,
+    9
+   ],
+   "caption": {
+    "ko": "아침 실수가 아직도 생각나?\n\n실수한 장면은 왜 그렇게 화질이 좋을까. 자꾸 다시 재생되지.\n\n신경 쓰인다는 건 책임감이 있다는 거야.\n\n고칠 건 고치고, 사과할 건 짧게 사과하고, 다음에 막을 방법 한 줄. 그러면 그만 봐도 돼.\n\n다음엔 어떻게 해볼지 한 줄 남겨볼래?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "When one mistake eats the whole day\n\nWhy do mistakes replay in such high quality?\n\nMinding it means you're responsible.\n\nFix what you can, apologize briefly if needed, write one line to prevent it. Then you can stop watching.\n\nWhat will you try next time?\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "혼자 끙끙대고 있는\n너한테",
+    "혼자 해내야 할 것 같아서\n말도 못 하고\n붙들고 있지.",
+    "혼자 버틴 거\n대단해.\n근데 계속 혼자일\n필요는 없어.\n\n\"이거 잘 모르겠어\"는\n빨리 말할수록 편해.\n듣는 사람도 그래.",
+    "Q:세상은 고통으로\n가득하지만,\n그것을 이겨내는 일로도\n가득하다.|헬렌 켈러, 『낙관주의』 (1903)",
+    "H:도움 청하는 법|막힌 걸 한 문장으로 정리해|물어볼 사람 한 명을 정해|\"10분만 같이 봐줄래?\"라고 보내",
+    "도와달라고 해도\n너는 여전히\n유능한 사람이야.\n말해보자."
+   ],
+   "en": [
+    "To the one\nstruggling alone",
+    "You think\nyou should manage on your own,\nso you keep holding it.",
+    "Carrying it alone\ntook strength.\nYou don't have to\nkeep doing it alone.",
+    "Q:Although the world is full\nof suffering,\nit is full also\nof the overcoming of it.|Helen Keller, Optimism (1903)",
+    "H:How to ask|Put the problem in one sentence|Choose one person|Send \"Can you look with me for ten minutes?\"",
+    "Asking for help\ndoesn't make you less capable.\nGo ahead and say it."
+   ],
+   "photos": [
+    43,
+    19,
+    30,
+    50,
+    57,
+    5
+   ],
+   "caption": {
+    "ko": "혼자 끙끙대고 있는 너한테\n\n혼자 해보려고 오래 붙들고 있었지. 그 마음 알아줄게.\n\n그런데 도와달라고 해도 너는 여전히 유능한 사람이야.\n\n막힌 걸 한 문장으로 적고 한 사람에게 보내. \"10분만 같이 봐줄래?\"\n\n떠오른 사람이 있어? 있다면 오늘 보내보자.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "To the one struggling alone\n\nYou held on for a long time trying to do it alone. That took something.\n\nAsking for help doesn't make you less capable.\n\nPut the problem in one sentence and send it: \"Can you look with me for ten minutes?\"\n\nDid someone come to mind? Send it today.\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "method",
+   "source": "참고: Gollwitzer, American Psychologist, 1999 (실행 의도)",
+   "ko": [
+    "작심삼일\n또 할 것 같으면",
+    "작심삼일이어도\n3일은 한 거야.\n그 마음을\n비웃지 마.",
+    "'운동해야지'는\n잘 안 지켜져.\n언제 뭘 할지 정해두면\n해낼 가능성이 높아져.\n\n그 한 문장 적어서\n잘 보이는 데 붙여.\n딱 하나만.",
+    "Q:천 리 길도\n발밑에서\n시작된다.|노자, 『도덕경』 64장",
+    "H:이렇게 해봐|할 일을 하나만 골라|\"만약 ○○하면, ○○한다\"로 써|예: 저녁 먹으면, 10분 걷는다",
+    "넷째 날에 못 해도\n다섯째 날이 있어.\n끊겨도 이어가면 돼.\n응원한다."
+   ],
+   "en": [
+    "An if-then plan\nfor habits\nthat fade",
+    "Three days and done\nis still three days.\nDon't laugh at yourself.",
+    "\"I should exercise\" is vague.\nDeciding when, where and what\nmakes follow-through\nmore likely.\n\nWrite one if-then sentence\nand put it\nwhere you'll see it.",
+    "Q:A journey of a thousand li\nbegins\nbeneath your feet.|Laozi, Tao Te Ching, 64",
+    "H:How to do it|Choose one action|Write \"If X happens, I will do Y\"|Example: After dinner, I walk for ten minutes",
+    "Miss day four?\nThere's day five.\nPick it back up.\nI'm rooting for you."
+   ],
+   "photos": [
+    34,
+    15,
+    23,
+    39,
+    46,
+    53
+   ],
+   "caption": {
+    "ko": "작심삼일 또 할 것 같으면\n\n작심삼일이라고 웃지만 속으로는 좀 속상하잖아.\n\n3일은 한 거야. 이번엔 마음 말고 때를 정하자. \"저녁 먹으면 10분 걷는다\" 이렇게.\n\n하루 빠져도 끝난 게 아니야.\n\n너의 '만약 ○○하면' 문장을 하나 적어줘.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n힘든 상태가 오래 이어지면 혼자 견디지 마세요. 자살예방상담전화 109 (24시간).\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "An if-then plan for habits that fade\n\nYou laugh about quitting on day three, but it stings a little.\n\nThree days happened. This time set a moment, not a mood: \"After dinner, I walk ten minutes.\"\n\nMissing one day doesn't end it.\n\nWrite your own \"if X, then I will\" sentence.\n\nSave it for later, or send it to someone who came to mind.\n\nIf things stay heavy, please don't carry it alone. In the US, call or text 988.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "이미 늦은 것\n같을 때",
+    "그때 시작했으면\n지금쯤 달랐을 텐데.\n그 생각 하다가\n오늘도 못 하지.",
+    "늦었다고 느끼는 건\n아직 하고 싶다는 거야.\n그 마음이 남아 있는 게\n얼마나 다행이야.\n\n1년 뒤의 너한테는\n오늘이 '그때'야.\n아직 안 늦었어.",
+    "Q:아무것도 시도할\n용기가 없다면\n삶은 대체\n무엇이겠니.|빈센트 반 고흐, 동생 테오에게 쓴 편지 (1881)",
+    "H:늦었다 싶을 때|하고 싶은 걸 한 줄로 적어|첫 단계 하나만 검색해|이번 주 30분을 달력에 넣어",
+    "너의 시간은\n아직 많이 남았어.\n오늘이\n제일 빠른 날이야."
+   ],
+   "en": [
+    "When it feels\ntoo late",
+    "\"If only I had started then.\"\nAnd that thought\nstops you today too.",
+    "Feeling late means\nyou still want it.\nHow lucky\nthat the wish remains.\n\nA year from now,\ntoday is \"then.\"",
+    "Q:What would life be\nif we had no courage\nto attempt anything?|Vincent van Gogh, letter to Theo (1881)",
+    "H:When it feels late|Write what you want in one line|Search just the first step|Put thirty minutes in your calendar",
+    "You still have time.\nToday is the earliest day\nleft."
+   ],
+   "photos": [
+    9,
+    1,
+    8,
+    18,
+    29,
+    42
+   ],
+   "caption": {
+    "ko": "이미 늦은 것 같을 때\n\n그때 시작했으면, 하는 생각이 오늘의 발목을 잡을 때가 있어.\n\n늦었다고 느끼는 건 아직 하고 싶다는 거야.\n\n오늘은 첫 단계 검색 하나면 돼. 거기까지만.\n\n늦었다고 접어둔 게 뭐였어?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "When it feels too late\n\n\"If only I'd started then\" can trip you today.\n\nFeeling late means you still want it.\n\nToday, just search for the first step. That's all.\n\nWhat did you shelve because it felt too late?\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "너한테만 유독\n모질게 굴 때",
+    "친구한텐 못 할 말을\n너한테는 쉽게 하더라.\n\"왜 이것밖에 못 해.\"",
+    "남한테는 다정하면서\n너한테만 엄격했지.\n오래 그러느라\n지쳤겠다.\n\n친구가 그랬으면\n\"그럴 수 있지\"\n했을 거잖아.\n너한테도 해줘.",
+    "일본에는 깨진 그릇을\n옻칠과 금으로 이어 붙이는\n'긴쓰기'라는 기법이 있어.\n\n깨진 자국을\n숨기지 않고 드러내.",
+    "H:나에게 다정하게|오늘 나에게 한 모진 말을 적어|친구에게라면 뭐라 할지 적어|그 문장을 나한테 읽어줘",
+    "너도\n아낌받아야 하는 사람이야.\n오늘은 너한테\n좀 봐줘."
+   ],
+   "en": [
+    "If you're only\nharsh with yourself",
+    "You say things to yourself\nyou'd never say\nto a friend.\n\"Is that all you can do?\"",
+    "Kind to others,\nstrict only with yourself.\nThat must be tiring.",
+    "In Japan there is kintsugi:\nmending broken pottery\nwith lacquer and gold.\n\nThe break isn't hidden.\nIt shows.",
+    "H:Being kind to yourself|Write the harsh thing you told yourself|Write what you'd tell a friend|Read that line to yourself",
+    "You deserve care too.\nGo easy on yourself\ntonight."
+   ],
+   "photos": [
+    58,
+    49,
+    56,
+    4,
+    14,
+    21
+   ],
+   "caption": {
+    "ko": "너한테만 유독 모질게 굴 때\n\n남한테는 \"그럴 수 있지\" 하면서 너한테는 왜 그렇게 단호해.\n\n오래 그랬으면 지쳤겠다.\n\n오늘 너한테 한 말 하나를 친구에게 하듯 바꿔 말해봐. 어색해도 한 번만.\n\n바꾼 문장을 여기 적어도 좋아.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "If you're only harsh with yourself\n\nYou tell others \"that happens,\" yet you're so firm with yourself.\n\nThat must have worn you out.\n\nTake one thing you told yourself today and say it the way you'd tell a friend. Once, even if it's awkward.\n\nLeave the new sentence here if you like.\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "method",
+   "source": "참고: Pearce 외, JAMA Psychiatry, 2022",
+   "ko": [
+    "기분이 푹\n가라앉은 날",
+    "가라앉는 날엔\n씻는 것도 큰일이지.\n그럴 수 있어.\n천천히 해도 돼.",
+    "몸을 꾸준히 움직이면\n우울을 겪을 위험이\n낮은 편이래.\n조금이라도 하는 게 나아.\n\n10분이 버거우면\n현관 밖에만\n나갔다 와.\n그것도 잘한 거야.",
+    "Q:하루를 다 살아내야\n한다고 생각하지 마.\n삶 전체를 한꺼번에\n떠올리면 지친다.|마르쿠스 아우렐리우스, 『명상록』 8권 36 (풀어 씀)",
+    "H:이렇게 해봐|일단 신발부터 신어|10분, 동네 한 바퀴|폰은 주머니에|하늘 한 번 봐",
+    "못 나갔어도 괜찮아.\n창문만 열어도 돼.\n이런 날이 이어지면\n혼자 있지 말고\n꼭 말해줘."
+   ],
+   "en": [
+    "Low mood?\nTry a ten-minute walk",
+    "On low days\neven a shower is a lot.\nThat happens.\nTake it slow.",
+    "People who move regularly\ntend to have a lower risk\nof depression.\nA little beats none.\n\nIf ten minutes is too much,\njust step outside the door\nand come back.",
+    "Q:Do not disturb yourself\nby picturing\nyour whole life at once.|Marcus Aurelius, Meditations 8.36",
+    "H:How to do it|If a friend had done|the same thing,|you'd probably start with|\"That happens.\"",
+    "Didn't get out? Fine.\nJust open a window.\nIf days stay like this,\nplease tell someone."
+   ],
+   "photos": [
+    2,
+    34,
+    45,
+    52,
+    59,
+    7
+   ],
+   "caption": {
+    "ko": "기분이 푹 가라앉은 날\n\n씻는 것도 큰일인 날이 있어. 이상한 거 아니야.\n\n신발만 신어보자. 나갈 수 있으면 10분, 어려우면 현관 밖에만.\n\n이런 날이 여러 날 이어지면 혼자 견디지 말고 꼭 누구에게 말해줘.\n\n오늘 하늘 봤어? 어땠는지 알려줘.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n힘든 상태가 오래 이어지면 혼자 견디지 마세요. 자살예방상담전화 109 (24시간).\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "Low mood? Try a ten-minute walk\n\nSome days even a shower is a big job. That isn't strange.\n\nJust put on your shoes. Ten minutes if you can, only past the door if you can't.\n\nIf days like this keep going, please don't carry them alone. Tell someone.\n\nDid you see the sky today? How was it?\n\nSave it for later, or send it to someone who came to mind.\n\nIf things stay heavy, please don't carry it alone. In the US, call or text 988.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "연락할 힘도\n없는 날",
+    "사람이 없는 게 아니라\n연락할 힘이\n없는 날이 있지.",
+    "아무하고도 말하기\n싫은 날이 있어.\n이상한 게 아니야.\n그만큼 지친 거야.\n\n대부분은 네 연락\n안 귀찮아해.\n생각보다\n훨씬 반가워해.",
+    "Q:세상은 고통으로\n가득하지만,\n그것을 이겨내는 일로도\n가득하다.|헬렌 켈러, 『낙관주의』 (1903)",
+    "H:힘이 없을 때 연락하기|편한 사람 한 명을 떠올려|사진 하나나 한 줄만 보내|답장은 천천히 해도 돼",
+    "연결되는 데\n긴 말은 필요 없어.\n네가 생각난다는 말,\n그거면 돼."
+   ],
+   "en": [
+    "No energy\neven to text?",
+    "It isn't that\nthere's no one.\nIt's that you have\nno energy to reach out.",
+    "Some days you don't want\nto talk to anyone.\nNothing wrong with that.\nYou're worn out.",
+    "Q:Although the world is full\nof suffering,\nit is full also\nof the overcoming of it.|Helen Keller, Optimism (1903)",
+    "H:Reaching out on empty|Think of one easy person|Send a photo or one line|Reply whenever you can",
+    "It doesn't take much\nto stay connected.\n\"I thought of you\"\nis enough."
+   ],
+   "photos": [
+    44,
+    17,
+    25,
+    41,
+    48,
+    55
+   ],
+   "caption": {
+    "ko": "연락할 힘도 없는 날\n\n답장할 힘도 없는 날, 괜히 미안해지지.\n\n대부분은 네 연락을 귀찮아하기보다 반가워해.\n\n긴 말 필요 없어. 사진 하나, 아니면 \"갑자기 생각났어\" 한 줄.\n\n생각난 사람이 있으면 지금 한 줄 보내고 와.\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "No energy even to text?\n\nOn days with no energy to reply, you feel oddly sorry.\n\nMost people are glad to hear from you, not bothered.\n\nNo long message needed. A photo, or \"you crossed my mind.\"\n\nIf someone came to mind, send one line now.\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  },
+  {
+   "type": "mind",
+   "ko": [
+    "이번 주\n버티느라 고생했다",
+    "일요일 밤인데\n잘한 것보다\n못한 것만 생각나지.",
+    "월요일부터 여기까지\n쉽지 않았지.\n중간에 몇 번\n그만두고 싶었을 거고.\n그래도 왔네.\n\n그래도\n이번 주를 통과했잖아.\n그거 당연한 거 아니야.",
+    "운동한 근육은\n움직이는 동안이 아니라\n쉬는 동안 회복해.\n\n쉬는 것도\n훈련의 일부야.",
+    "H:일요일 밤 준비|이번 주에 잘 버틴 순간 하나 적어|다음 주 목표 하나만 정해|평소보다 30분 일찍 누워",
+    "고생했다, 진짜.\n다음 주도\n한 걸음씩 가자.\n잘 자."
+   ],
+   "en": [
+    "To you,\nwho got through\nthe week",
+    "Sunday night,\nwhen the misses\ncome to mind first.",
+    "Monday to here\nwasn't easy.\nYou wanted to quit\na few times.\nYou still made it.",
+    "Muscles rebuild\nwhile you rest,\nnot while you lift.\n\nRest is part\nof the training.",
+    "H:Sunday night|Write one moment you held up well|Set a single goal for next week|Lie down thirty minutes early",
+    "You did well. Really.\nNext week,\none step at a time.\nSleep well."
+   ],
+   "photos": [
+    5,
+    3,
+    10,
+    20,
+    33,
+    44
+   ],
+   "caption": {
+    "ko": "이번 주 버티느라 고생했다\n\n월요일부터 여기까지 오느라 애썼다.\n\n중간에 몇 번은 그만두고 싶었을 텐데 그래도 왔네.\n\n잘 버틴 순간 하나만 떠올리고, 다음 주 목표는 하나만. 그리고 오늘은 일찍 눕자.\n\n이번 주에 제일 잘 버틴 순간은 언제였어?\n\n남겨두고 싶으면 저장, 생각나는 사람이 있으면 보내줘.\n\n#퇴근클럽 #위로 #동기부여 #직장인 #마음회복",
+    "en": "To you, who got through the week\n\nYou came a long way from Monday.\n\nYou probably wanted to quit a few times, and you still made it.\n\nRemember one moment you held up, set one goal for next week, and lie down early.\n\nWhen did you hold up best this week?\n\nSave it for later, or send it to someone who came to mind.\n\n#afterworkclub #comfort #motivation #mentalwellness #hardday"
+   }
+  }
+ ]
+}
