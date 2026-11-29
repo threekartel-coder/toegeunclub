@@ -27,10 +27,10 @@ def title(text):
 
 
 def next_index(data, lang, media, now):
-    """올릴 글 번호. 최근 20시간 안에 올렸으면 None, 다 올렸으면 len(posts)."""
+    """올릴 글 번호. 최근 18시간 안에 올렸으면 None, 다 올렸으면 len(posts)."""
     if media:
         last = max(dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z") for m in media)
-        if now - last < dt.timedelta(hours=20):
+        if now - last < dt.timedelta(hours=18):
             return None
     done = {title(m.get("caption", "")) for m in media}
     return next((i for i, p in enumerate(data["posts"]) if title(caption(data, lang, p)) not in done), len(data["posts"]))
@@ -96,7 +96,7 @@ def publish(data, lang):
     now = dt.datetime.now(dt.timezone.utc) + (dt.timedelta(days=2) if os.environ.get("FORCE") == "true" else dt.timedelta())
     i = next_index(data, lang, media, now)
     if i is None:
-        return print("최근 20시간 안에 올렸습니다")
+        return print("최근 18시간 안에 올렸습니다")
     if i >= len(data["posts"]):
         sys.exit("준비한 게시물을 다 썼습니다. 새 글을 추가하세요.")
     text = caption(data, lang, data["posts"][i])
