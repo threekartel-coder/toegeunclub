@@ -6,7 +6,8 @@
 import datetime as dt, json, os, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).parent
-API = "https://graph.instagram.com"
+API = "https://graph.facebook.com/v23.0"  # 통합 로그인(시스템 사용자) 토큰
+IG_ID = {"ko": "17841417720627306", "en": "17841437122463308"}  # 공개 계정 번호 (비밀 아님)
 LOW = 7  # 남은 글이 이보다 적으면 실패 처리해서 GitHub가 메일로 알리게 함
 
 
@@ -89,7 +90,7 @@ def all_media(me):
 
 
 def publish(data, lang):
-    me = call("me", fields="user_id")["user_id"]
+    me = IG_ID[lang]
     i = next_index(data, lang, all_media(me), dt.datetime.now(dt.timezone.utc))
     if i is None:
         return print("최근 20시간 안에 올렸습니다")
