@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """posts.json -> images/{ko,en}/DD-N.jpg (1080x1350). 맥에서 실행: python3 render.py [일수]
 사진은 photos/cNN.jpg (없으면 ids.txt의 Unsplash 주소에서 받는다). 표지 프리텐다드, 본문 명조."""
-import concurrent.futures, html, json, pathlib, subprocess, sys, tempfile, urllib.request
+import concurrent.futures, html, re, json, pathlib, subprocess, sys, tempfile, urllib.request
 
 ROOT = pathlib.Path(__file__).parent
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -21,7 +21,12 @@ def photo(n):
 def page(lang, meta, post, n):
     e, text, total = html.escape, post[lang][n], len(post[lang])
     top = f'<div class="top"><span>{e(meta["brand"])}</span><span>{n + 1}/{total}</span></div>'
-    if n == 0:
+    if n == 0 and post.get("hook"):  # 후킹 표지: 한 줄 상황 + 큰 결론, *강조*는 노란색
+        kick, title = post["hook"][lang]
+        title = re.sub(r"\*(.+?)\*", r'<b>\1</b>', e(title))
+        more = "넘겨 봐" if lang == "ko" else "Swipe"
+        inner = f'<div class="hook"><div class="kick">{e(kick)}</div><h1>{title}</h1></div><div class="more">{more} ›</div>'
+    elif n == 0:
         inner = f'<div class="head"><h1>{e(text)}</h1></div>'
     elif text.startswith("Q:"):
         quote, who = text[2:].split("|")
@@ -39,6 +44,8 @@ def page(lang, meta, post, n):
         inner = f'<div class="mid"><div class="big">{e(text)}</div>{extra}</div>'
     shade = ("linear-gradient(180deg,rgba(0,0,0,.42),rgba(0,0,0,.05) 30%,rgba(0,0,0,.1) 50%,rgba(0,0,0,.75))"
              if n == 0 else "rgba(12,12,11,.6)")
+    if n == 0 and post.get("hook"):
+        shade = "linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.45) 40%,rgba(0,0,0,.8))"
     return f"""<!doctype html><html lang="{lang}"><meta charset="utf-8"><style>
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{width:1080px;height:1350px;overflow:hidden;position:relative;color:#F4F2ED;font-family:'Pretendard',sans-serif;
@@ -55,6 +62,11 @@ text-shadow:0 2px 24px rgba(0,0,0,.45)}}
 .who{{font-size:28px;margin-top:56px;opacity:.82;border-top:1.5px solid rgba(244,242,237,.45);padding-top:24px}}
 .kicker{{font-size:44px;font-weight:700;margin-bottom:40px}}
 p{{font-size:40px;line-height:1.5;padding:32px 0;border-top:1.5px solid rgba(244,242,237,.4)}}
+.hook{{position:absolute;left:80px;right:80px;top:50%;transform:translateY(-50%)}}
+.hook h1{{font-size:{118 if lang == "ko" else 100}px;line-height:1.2}}
+.hook b{{color:#FFD45C;font-weight:800}}
+.kick{{font-size:40px;font-weight:600;margin-bottom:44px;opacity:.92}}
+.more{{position:absolute;right:80px;bottom:72px;font-size:30px;font-weight:600;opacity:.85}}
 .source{{position:absolute;left:80px;right:80px;bottom:60px;font-size:22px;opacity:.6}}
 </style><body><div class="f" style="background:url('{photo(post["photos"][n])}') center/cover"></div>
 <div class="f" style="background:{shade}"></div>{top}{inner}"""
