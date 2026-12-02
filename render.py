@@ -18,14 +18,14 @@ def photo(n):
     return path.as_uri()
 
 
-def page(lang, meta, post, n):
+def page(lang, meta, post, n, reel=False):
     e, text, total = html.escape, post[lang][n], len(post[lang])
     top = f'<div class="top"><span>{e(meta["brand"])}</span><span>{n + 1}/{total}</span></div>'
     if n == 0 and post.get("hook"):  # 후킹 표지: 한 줄 상황 + 큰 결론, *강조*는 노란색
         kick, title = post["hook"][lang]
         title = re.sub(r"\*(.+?)\*", r'<b>\1</b>', e(title))
-        more = "넘겨 봐" if lang == "ko" else "Swipe"
-        inner = f'<div class="hook"><div class="kick">{e(kick)}</div><h1>{title}</h1></div><div class="more">{more} ›</div>'
+        more = "" if reel else f'<div class="more">{"넘겨 봐" if lang == "ko" else "Swipe"} ›</div>'
+        inner = f'<div class="hook"><div class="kick">{e(kick)}</div><h1>{title}</h1></div>{more}'
     elif n == 0:
         inner = f'<div class="head"><h1>{e(text)}</h1></div>'
     elif text.startswith("Q:"):

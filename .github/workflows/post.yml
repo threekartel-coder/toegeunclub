@@ -25,3 +25,7 @@ jobs:
       - run: python3 post.py "$LANG_CODE"
         env:
           IG_TOKEN: ${{ (inputs.lang == 'en' || github.event.schedule == '7 23 * * *') && secrets.IG_TOKEN_EN || secrets.IG_TOKEN_KO }}
+      - if: ${{ !cancelled() }}  # 게시물이 실패해도 릴스는 따로 시도
+        run: python3 post.py "$LANG_CODE" reel
+        env:
+          IG_TOKEN: ${{ (inputs.lang == 'en' || github.event.schedule == '7 23 * * *') && secrets.IG_TOKEN_EN || secrets.IG_TOKEN_KO }}

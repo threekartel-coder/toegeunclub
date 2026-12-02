@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """아직 안 올린 다음 게시물 하나를 인스타그램에 올린다. GitHub Actions에서 실행.
-  python post.py ko|en          실제 게시 (IG_TOKEN, IMAGE_BASE_URL 필요)
+  python post.py ko|en [reel]   실제 게시 (IG_TOKEN, IMAGE_BASE_URL 필요). reel이면 릴스 줄을 따로 센다
   python post.py --check        올리지 않고 글·이미지 전체 점검
 """
 import datetime as dt, json, os, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
@@ -45,6 +45,7 @@ def check(data):
             assert text.count("#") <= 5, f"{i + 1}일 {lang}: 해시태그 5개 초과"
             for n in range(1, len(post[lang]) + 1):
                 assert (ROOT / f"images/{lang}/{i + 1:02d}-{n}.jpg").exists(), f"{i + 1}일 {lang} {n}장 이미지 없음"
+            assert (ROOT / f"릴스/{lang}_{i + 1:02d}.mp4").exists(), f"{i + 1}일 {lang} 릴스 없음"
     now = dt.datetime.now(dt.timezone.utc)
     for lang in ("ko", "en"):
         titles = [title(caption(data, lang, p)) for p in data["posts"]]
@@ -69,7 +70,7 @@ def call(path, method="GET", **params):
 
 
 def wait_ready(container):
-    for _ in range(30):
+    for _ in range(60):  # 영상은 처리가 오래 걸림
         status = call(container, fields="status_code")["status_code"]
         if status == "FINISHED":
             return
@@ -82,16 +83,16 @@ def wait_ready(container):
 def all_media(me):
     found, after = [], None
     while True:
-        page = call(f"{me}/media", fields="caption,timestamp", limit=100, **({"after": after} if after else {}))
+        page = call(f"{me}/media", fields="caption,timestamp,media_product_type", limit=100, **({"after": after} if after else {}))
         found += page.get("data", [])
         after = page.get("paging", {}).get("cursors", {}).get("after")
         if not page.get("paging", {}).get("next"):
             return found
 
 
-def publish(data, lang):
+def publish(data, lang, reel=False):
     me = IG_ID[lang]
-    media = all_media(me)
+    media = [m for m in all_media(me) if (m.get("media_product_type") == "REELS") == reel]  # 게시물·릴스 따로 센다
     # FORCE=true: 사람이 수동 실행할 때만. 20시간 간격을 건너뛰되 올린 글은 다시 안 올림
     now = dt.datetime.now(dt.timezone.utc) + (dt.timedelta(days=2) if os.environ.get("FORCE") == "true" else dt.timedelta())
     i = next_index(data, lang, media, now)
@@ -100,6 +101,11 @@ def publish(data, lang):
     if i >= len(data["posts"]):
         sys.exit("준비한 게시물을 다 썼습니다. 새 글을 추가하세요.")
     text = caption(data, lang, data["posts"][i])
+    if reel:
+        url = f"{os.environ['IMAGE_BASE_URL']}/{urllib.parse.quote('릴스')}/{lang}_{i + 1:02d}.mp4"
+        box = call(f"{me}/media", "POST", media_type="REELS", video_url=url, caption=text)["id"]
+        wait_ready(box)
+        return print("릴스 게시 완료:", call(f"{me}/media_publish", "POST", creation_id=box)["id"])
     children = []
     for n in range(1, len(data["posts"][i][lang]) + 1):
         url = f"{os.environ['IMAGE_BASE_URL']}/images/{lang}/{i + 1:02d}-{n}.jpg"
@@ -116,4 +122,4 @@ def publish(data, lang):
 
 if __name__ == "__main__":
     data = json.loads((ROOT / "posts.json").read_text())
-    check(data) if sys.argv[1] == "--check" else publish(data, sys.argv[1])
+    check(data) if sys.argv[1] == "--check" else publish(data, sys.argv[1], sys.argv[2:] == ["reel"])
